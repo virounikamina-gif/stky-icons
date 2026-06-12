@@ -1,0 +1,1 @@
+# stky-icons
